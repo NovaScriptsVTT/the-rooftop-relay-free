@@ -1,0 +1,21 @@
+{
+ "name": "The Rooftop Relay: GM guide",
+ "ownership": {
+  "default": 0
+ },
+ "pages": [
+  {
+   "name": "Start here",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 1000,
+   "text": {
+    "format": 1,
+    "content": "<p><em>One race in one page, for any game. Free edition 0.9.0. Use Easy 10, Medium 15, Hard 20, or your own game's numbers.</em></p>\n<p><strong>What happened.</strong> The Lamp House is full of children with the lamp fever, and the drops are at <strong>Dispatch Yard</strong>, on the other side of the Tangle. The carts are stuck. <strong>Bettany Crake</strong>, who runs the yard, needs people who can run. She pays 20 silver a head, and double if the drops arrive before the last lamp goes out.</p>\n<p><strong>The course.</strong> Only the streets are open tonight. Start at <strong>Dispatch Yard</strong> (the parcel on the ground). Go down the west lane to <strong>3 Fish Corner</strong>, through the south of the market to <strong>5 Laundry Lane</strong>, then up the east lane to <strong>Lamp House</strong> (the bright lamp). That is 46 squares of 5 feet. The Copper Gate, east of the market, is locked.</p>\n<p><strong>Set up.</strong> One runner starts with the parcel in the yard. Everybody else may stand anywhere in the streets. Put one friend at 3 and one at 5. With two players, the first runner hurries ahead after handing over. If you are one runner short, use <strong>Pip</strong>, Bettany's nephew, who does what he is told.</p>\n<p><strong>Every round</strong></p>\n<ol>\n<li>Every runner moves up to 6 squares, or their own speed, and does one thing. Going through people or stalls costs nothing extra tonight.</li>\n<li><strong>Push:</strong> once a round, a runner may try a Medium check to run 3 squares more. If it fails, they trip and run 3 fewer.</li>\n<li><strong>Handoff:</strong> both runners stand in the same marked place, on the same floor. It is free. The one who takes the parcel may still move in this round if they have not moved yet. No throwing: the bottles are glass.</li>\n<li>Tick the place on its checkpoint card, and tick the round on the race sheet.</li>\n</ol>\n<p><strong>The rules that matter.</strong> The parcel has to visit 3 and then 5, in this order. It changes hands at both. If nobody is waiting, the runner carries on alone, and the team <strong>loses a round</strong>.</p>\n<p><strong>Trouble.</strong> Use one in each leg. <em>West lane:</em> a goat has eaten through its rope and likes the parcel (Easy to calm, or lose 2 squares). <em>Market:</em> a fish seller is sure that you are the thief from yesterday (Medium to talk, or go around, 3 squares). <em>East lane:</em> wet washing everywhere, and nobody can see the ground (Easy to keep your feet, or stop here this round).</p>\n<p><strong>The way around.</strong> If the south lane is blocked, or the players want it: from 3, go up the <strong>market stair</strong> at 2, over the roofs to the east, and down the <strong>east stair</strong>. Hand over at <strong>2 Stair Foot</strong> instead of 5. It is 50 squares. Going over a plank bridge needs an Easy check. If it fails, the runner waits in front of it until next round. Nobody falls.</p>\n<p><strong>The clock.</strong> A perfect run takes 7 rounds. The last lamp goes out at the end of round <strong>9</strong> (Easy 11, Hard 8).</p>\n<p><strong>Endings.</strong> <em>In time:</em> the bell on the roof rings, one window after another turns yellow, and Bettany pays double without a word, which is how you know. <em>Late, up to 3 rounds:</em> everybody gets the drops, two children will cough all winter, and it is the normal pay. <em>Later:</em> the nurse takes the parcel in the dark and says \"thank you\" very politely. The drops still work. Somebody will have to find new lamp oil. <em>The parcel breaks</em> only if a player chooses to drop it. Half of the drops can be saved.</p>\n<p><strong>Without Foundry.</strong> Use the map with or without grid (36 by 24 squares). <code>Two-Floors.png</code> shows street and roofs side by side. <code>Checkpoint-Cards.pdf</code> has the cards and the race sheet. <em>Not yet playtested with a live group.</em></p>\n<p class=\"dia\"><img src=\"modules/the-rooftop-relay-free/maps/guide-floors.webp\"></p>"
+   }
+  }
+ ]
+}

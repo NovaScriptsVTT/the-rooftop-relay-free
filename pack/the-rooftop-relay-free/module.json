@@ -1,0 +1,24 @@
+{
+  "id": "the-rooftop-relay-free",
+  "title": "The Rooftop Relay (Free)",
+  "description": "A free town quarter battle map with roofs, streets, walls and lights, and a complete one-page parcel race. One button in the Scenes tab adds the scene and the guide to your world.",
+  "version": "0.9.0",
+  "authors": [
+    {
+      "name": "peachnick",
+      "url": "https://github.com/Aneeqkhan29"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "url": "https://github.com/Aneeqkhan29/the-rooftop-relay-free",
+  "manifest": "https://github.com/Aneeqkhan29/the-rooftop-relay-free/releases/latest/download/module.json",
+  "download": "https://github.com/Aneeqkhan29/the-rooftop-relay-free/releases/download/v0.9.0/the-rooftop-relay-free-0.9.0.zip",
+  "readme": "https://github.com/Aneeqkhan29/the-rooftop-relay-free#readme",
+  "bugs": "https://github.com/Aneeqkhan29/the-rooftop-relay-free/issues"
+}

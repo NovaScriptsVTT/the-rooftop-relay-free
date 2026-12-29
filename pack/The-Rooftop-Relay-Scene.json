@@ -1,0 +1,2126 @@
+{
+ "name": "The Rooftop Relay",
+ "width": 4608,
+ "height": 3072,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 128,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.22,
+  "color": "#000000",
+  "style": "solidLines",
+  "thickness": 1
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.2,
+  "darknessLock": false,
+  "globalLight": {
+   "enabled": true
+  },
+  "cycle": true
+ },
+ "initial": {
+  "x": 2304,
+  "y": 1536,
+  "scale": 0.4
+ },
+ "levels": [
+  {
+   "_id": "1d9d3a9d6fdab60e",
+   "name": "Map",
+   "elevation": {
+    "bottom": 0,
+    "top": null
+   },
+   "background": {
+    "src": "modules/the-rooftop-relay-free/maps/district.webp",
+    "color": "#0c0d14"
+   }
+  }
+ ],
+ "initialLevel": "1d9d3a9d6fdab60e",
+ "walls": [
+  {
+   "_id": "7962494d714a52ad",
+   "c": [
+    128,
+    1152,
+    128,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ed898ed9e5dde3e0",
+   "c": [
+    256,
+    128,
+    256,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "18899e57fd873d45",
+   "c": [
+    256,
+    2048,
+    256,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a293c5651eb97fe4",
+   "c": [
+    512,
+    768,
+    512,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "61b3fde39da66d0d",
+   "c": [
+    640,
+    2048,
+    640,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c6521147771557c9",
+   "c": [
+    768,
+    256,
+    768,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "3e43511482e041c6",
+   "c": [
+    768,
+    768,
+    768,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "01a6d4eb0d34dbc7",
+   "c": [
+    896,
+    256,
+    896,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2a332afa9e96071b",
+   "c": [
+    896,
+    1152,
+    896,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0bbd1f2372792b1e",
+   "c": [
+    1152,
+    128,
+    1152,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "bcb2c91390736304",
+   "c": [
+    1152,
+    512,
+    1152,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "77f76dba52e27769",
+   "c": [
+    1408,
+    128,
+    1408,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "03cd697d09e588f3",
+   "c": [
+    1408,
+    512,
+    1408,
+    896
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0fbbda64392853b0",
+   "c": [
+    1536,
+    128,
+    1536,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2d66ae37280be9dd",
+   "c": [
+    1536,
+    1536,
+    1536,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "986773ea78529802",
+   "c": [
+    1664,
+    128,
+    1664,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c863da82d909de32",
+   "c": [
+    1664,
+    2816,
+    1664,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ca8ab4c5f0f7cf76",
+   "c": [
+    1792,
+    1792,
+    1792,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "e145219de6863720",
+   "c": [
+    1792,
+    2176,
+    1792,
+    2304
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "e21c9baaaf8fe8fb",
+   "c": [
+    2048,
+    640,
+    2048,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "102a7557d668dd2d",
+   "c": [
+    2048,
+    1792,
+    2048,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7996fb42d1f7ea73",
+   "c": [
+    2048,
+    2176,
+    2048,
+    2304
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0e1a0f1922077c24",
+   "c": [
+    2048,
+    2560,
+    2048,
+    2688
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fcc2a030382ecd49",
+   "c": [
+    2176,
+    640,
+    2176,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fef7f6df32a7050c",
+   "c": [
+    2176,
+    2048,
+    2176,
+    2304
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "35c398a6e91aea22",
+   "c": [
+    2304,
+    128,
+    2304,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "50092d90bbde2670",
+   "c": [
+    2304,
+    384,
+    2304,
+    896
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "766720ddf39002ab",
+   "c": [
+    2304,
+    2560,
+    2304,
+    2688
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "626f2fe613775fe3",
+   "c": [
+    2432,
+    2048,
+    2432,
+    2432
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "e04ad7475db6a3b5",
+   "c": [
+    2560,
+    128,
+    2560,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "9c5cb3d4dfd21175",
+   "c": [
+    2560,
+    384,
+    2560,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "1a1d8509a4f44641",
+   "c": [
+    2560,
+    1920,
+    2560,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "98f984809cbacf55",
+   "c": [
+    2688,
+    1152,
+    2688,
+    1536
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d5790d8c918d0597",
+   "c": [
+    2688,
+    2304,
+    2688,
+    2432
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "9e90c958b246efaa",
+   "c": [
+    2816,
+    1920,
+    2816,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "1c2b5352daffdc8a",
+   "c": [
+    2944,
+    384,
+    2944,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "bf64e24d0d6df3d0",
+   "c": [
+    2944,
+    1152,
+    2944,
+    1536
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c48a458edc784dd7",
+   "c": [
+    3072,
+    1536,
+    3072,
+    1664
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "1f9e0cf6e3c675b3",
+   "c": [
+    3072,
+    1920,
+    3072,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "1137a34c3e49d4c1",
+   "c": [
+    3072,
+    2816,
+    3072,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a680f1647ecc717f",
+   "c": [
+    3200,
+    384,
+    3200,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "31bef174f1bb9583",
+   "c": [
+    3328,
+    128,
+    3328,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "482d91aa00d91353",
+   "c": [
+    3328,
+    640,
+    3328,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "de4d8c3275e4cfc3",
+   "c": [
+    3584,
+    128,
+    3584,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "6c168a17a9e49641",
+   "c": [
+    3584,
+    640,
+    3584,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "93d8415438173cd1",
+   "c": [
+    3712,
+    1152,
+    3712,
+    1664
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "e65a505b8be7c472",
+   "c": [
+    3712,
+    1920,
+    3712,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "972dd55a527d9ea5",
+   "c": [
+    3840,
+    256,
+    3840,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d1a78ee91eea3f2e",
+   "c": [
+    3968,
+    256,
+    3968,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "aaed9a60f8dd8995",
+   "c": [
+    3968,
+    768,
+    3968,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "237756056eabca75",
+   "c": [
+    4096,
+    2048,
+    4096,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7b5d4c2ad8402f41",
+   "c": [
+    4224,
+    768,
+    4224,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "361bf02e00202bf3",
+   "c": [
+    4480,
+    128,
+    4480,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2a4f2c23a5980c27",
+   "c": [
+    4480,
+    1152,
+    4480,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "61aa542f0e87490f",
+   "c": [
+    128,
+    1152,
+    512,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "8432e0176858c71c",
+   "c": [
+    128,
+    2048,
+    256,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "584d8094cc91225e",
+   "c": [
+    256,
+    128,
+    1152,
+    128
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "241f8b6ec1146faf",
+   "c": [
+    256,
+    768,
+    512,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fd44f0be3cb0acb2",
+   "c": [
+    256,
+    2944,
+    1664,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "24ec29d09e30c247",
+   "c": [
+    640,
+    2048,
+    896,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "83c6420bf8a26612",
+   "c": [
+    640,
+    2560,
+    1536,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d679dc7752c1526e",
+   "c": [
+    768,
+    256,
+    896,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ce8ff31dd629eeec",
+   "c": [
+    768,
+    384,
+    896,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7d4afc31f8cc3c20",
+   "c": [
+    768,
+    768,
+    1152,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "acc526cb1c156c4b",
+   "c": [
+    768,
+    1152,
+    896,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "627a4514445324eb",
+   "c": [
+    1152,
+    384,
+    1408,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "f9c90b93ee595689",
+   "c": [
+    1152,
+    512,
+    1408,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "4e9e83904bcd61b8",
+   "c": [
+    1408,
+    128,
+    1536,
+    128
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7db0c586b276c63a",
+   "c": [
+    1408,
+    896,
+    2304,
+    896
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fb19b1d01867a1c8",
+   "c": [
+    1536,
+    256,
+    1664,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "b4c7fc6e505ca628",
+   "c": [
+    1536,
+    1536,
+    2688,
+    1536
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "210a272519fb3630",
+   "c": [
+    1664,
+    128,
+    2304,
+    128
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "dd705a181a7345f0",
+   "c": [
+    1664,
+    2816,
+    3072,
+    2816
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "3c138049c84fd21b",
+   "c": [
+    1792,
+    1792,
+    2048,
+    1792
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "3c325e00153583e3",
+   "c": [
+    1792,
+    1920,
+    2048,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "71172a40bb110d48",
+   "c": [
+    1792,
+    2176,
+    2048,
+    2176
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c398cc5504f75417",
+   "c": [
+    1792,
+    2304,
+    2048,
+    2304
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "b8028078a1f63384",
+   "c": [
+    2048,
+    640,
+    2176,
+    640
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "17084edfb2683462",
+   "c": [
+    2048,
+    768,
+    2176,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "953b78cb1742a923",
+   "c": [
+    2048,
+    2560,
+    2304,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "36ed6e2c91319df5",
+   "c": [
+    2048,
+    2688,
+    2304,
+    2688
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "5ee8c38dd9e5b2f2",
+   "c": [
+    2176,
+    2048,
+    2432,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "f283b1abf6823cb6",
+   "c": [
+    2176,
+    2304,
+    2688,
+    2304
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2f674d4afa720f96",
+   "c": [
+    2304,
+    256,
+    2560,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2b0b9bb18e7523f0",
+   "c": [
+    2304,
+    384,
+    2560,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a6d1dc919a9e6bd7",
+   "c": [
+    2432,
+    2432,
+    2688,
+    2432
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d95a681f18515ac8",
+   "c": [
+    2560,
+    128,
+    3328,
+    128
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "71799b688b2b2f95",
+   "c": [
+    2560,
+    1152,
+    2688,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "30f289137a872962",
+   "c": [
+    2560,
+    1920,
+    2816,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "577b2eaea6876722",
+   "c": [
+    2560,
+    2048,
+    2816,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "24586f3955abc451",
+   "c": [
+    2944,
+    384,
+    3200,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "94d85d1a4243aea5",
+   "c": [
+    2944,
+    512,
+    3200,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2b04d5170620ef43",
+   "c": [
+    2944,
+    1152,
+    3328,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d59828e62a2d6844",
+   "c": [
+    2944,
+    1536,
+    3072,
+    1536
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "95647eb1f631f460",
+   "c": [
+    3072,
+    1664,
+    3712,
+    1664
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "cd927c5845e26bb7",
+   "c": [
+    3072,
+    1920,
+    3712,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c7445b7200893b66",
+   "c": [
+    3072,
+    2560,
+    4096,
+    2560
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c2c55832306530d5",
+   "c": [
+    3072,
+    2944,
+    4480,
+    2944
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0f241ce4c4a100e7",
+   "c": [
+    3328,
+    512,
+    3584,
+    512
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a8ca69571ddef166",
+   "c": [
+    3328,
+    640,
+    3584,
+    640
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "8511b6ff757c8ef9",
+   "c": [
+    3584,
+    128,
+    4480,
+    128
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0401bcff3843536d",
+   "c": [
+    3584,
+    768,
+    3968,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "8b6e7ccd786eeac8",
+   "c": [
+    3712,
+    1152,
+    3968,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a2ec3d5347e84244",
+   "c": [
+    3712,
+    2048,
+    4096,
+    2048
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "35178725d9734b6e",
+   "c": [
+    3840,
+    256,
+    3968,
+    256
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "9b2242c729a4797e",
+   "c": [
+    3840,
+    384,
+    3968,
+    384
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "3dd1363f20751aa7",
+   "c": [
+    4224,
+    768,
+    4480,
+    768
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "37aa359cd1c0654b",
+   "c": [
+    4224,
+    1152,
+    4480,
+    1152
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "78334d581fc84200",
+   "c": [
+    3072,
+    1664,
+    3072,
+    1920
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  }
+ ],
+ "lights": [
+  {
+   "_id": "5a207536f57bde93",
+   "name": "lamp 0",
+   "x": 858,
+   "y": 1190,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "ae4c83b2d9b038a3",
+   "name": "lamp 1",
+   "x": 1574,
+   "y": 2048,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "5ee725c30fb4fd99",
+   "name": "lamp 2",
+   "x": 3034,
+   "y": 2509,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "cca17ba87080fd77",
+   "name": "lamp 3",
+   "x": 3750,
+   "y": 1190,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "8be770cd16e806b6",
+   "name": "lamp 4",
+   "x": 608,
+   "y": 2240,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "b595eaf0cafea9c1",
+   "name": "lamp 5",
+   "x": 4134,
+   "y": 2368,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "dd973e3adb8c9391",
+   "name": "lamp 6",
+   "x": 3661,
+   "y": 1690,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 6.0,
+    "color": "#ffb55a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "f55baa264abff4ad",
+   "name": "lamp house",
+   "x": 3904,
+   "y": 1395,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 30,
+    "bright": 10,
+    "color": "#ffd98a",
+    "alpha": 0.4,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  }
+ ],
+ "thumb": "modules/the-rooftop-relay-free/maps/thumb.webp",
+ "navigation": true,
+ "_stats": {
+  "coreVersion": "14.371"
+ }
+}
