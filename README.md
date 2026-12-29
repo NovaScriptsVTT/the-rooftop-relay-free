@@ -9,7 +9,7 @@ A free map of a crowded city quarter with streets below and roofs above, and a c
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/the-rooftop-relay-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/the-rooftop-relay-free/releases/latest/download/module.json`
 3. Open your world and enable **The Rooftop Relay (Free)** under Manage Modules.
 4. Open the Scenes tab and click **Add The Rooftop Relay**.
 
@@ -35,7 +35,7 @@ The roofs and the plank bridges:
 
 ## Other tabletops
 
-Download `The-Rooftop-Relay-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/the-rooftop-relay-free/releases/latest). It has the map with and without a grid (4608 × 3072 pixels), the guide, the cards and the picture of both floors, and a Foundry scene file for setting it up by hand.
+Download `The-Rooftop-Relay-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/the-rooftop-relay-free/releases/latest). It has the map with and without a grid (4608 × 3072 pixels), the guide, the cards and the picture of both floors, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 
